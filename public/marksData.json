@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "name": "Alice",
+        "marks": {
+            "math": 85,
+            "english": 78,
+            "science": 92
+        }
+    },
+    {
+        "id": 2,
+        "name": "Bob",
+        "marks": {
+            "math": 74,
+            "english": 81,
+            "science": 69
+        }
+    },
+    {
+        "id": 3,
+        "name": "Charlie",
+        "marks": {
+            "math": 90,
+            "english": 85,
+            "science": 88
+        }
+    },
+    {
+        "id": 4,
+        "name": "David",
+        "marks": {
+            "math": 67,
+            "english": 72,
+            "science": 70
+        }
+    },
+    {
+        "id": 5,
+        "name": "Eva",
+        "marks": {
+            "math": 80,
+            "english": 95,
+            "science": 89
+        }
+    },
+    {
+        "id": 6,
+        "name": "Frank",
+        "marks": {
+            "math": 92,
+            "english": 76,
+            "science": 84
+        }
+    },
+    {
+        "id": 7,
+        "name": "Grace",
+        "marks": {
+            "math": 88,
+            "english": 91,
+            "science": 94
+        }
+    },
+    {
+        "id": 8,
+        "name": "Helen",
+        "marks": {
+            "math": 73,
+            "english": 85,
+            "science": 77
+        }
+    },
+    {
+        "id": 9,
+        "name": "Ian",
+        "marks": {
+            "math": 69,
+            "english": 74,
+            "science": 71
+        }
+    },
+    {
+        "id": 10,
+        "name": "Jack",
+        "marks": {
+            "math": 95,
+            "english": 89,
+            "science": 93
+        }
+    }
+]

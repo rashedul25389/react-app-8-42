@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "name": "Basic",
+        "price": "$20/mo",
+        "description": "Perfect for beginners who want access to gym equipment and stay active.",
+        "features": [
+            "Access to gym equipment",
+            "1 group class per week",
+            "Locker room access"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Standard",
+        "price": "$40/mo",
+        "popular": true,
+        "description": "Ideal for regular gym-goers looking for more classes and occasional personal training.",
+        "features": [
+            "Unlimited gym access",
+            "3 group classes per week",
+            "Personal training session once a month",
+            "Locker room access"
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Premium",
+        "price": "$60/mo",
+        "description": "For fitness enthusiasts who want unlimited classes and weekly personal training.",
+        "features": [
+            "Unlimited gym access",
+            "Unlimited group classes",
+            "Weekly personal training sessions",
+            "Sauna & spa access",
+            "Locker room access"
+        ]
+    },
+    {
+        "id": 4,
+        "name": "VIP",
+        "price": "$100/mo",
+        "description": "The ultimate plan with all amenities, 24/7 access, and VIP perks.",
+        "features": [
+            "All Premium features",
+            "Nutrition consultation",
+            "VIP lounge access",
+            "24/7 gym access",
+            "Priority support"
+        ]
+    }
+]
